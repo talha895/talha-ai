@@ -1,0 +1,66 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// --- Kaghaz (Warm Ivory Paper - Default Light) ---
+val KaghazBackground = Color(0xFFFAF6EE)
+val KaghazSurface = Color(0xFFF3ECE0)
+val KaghazSurfaceVariant = Color(0xFFE9DFCE)
+val KaghazPrimary = Color(0xFF1E4E5F) // Deep Literary Teal
+val KaghazOnPrimary = Color(0xFFFAF6EE)
+val KaghazPrimaryContainer = Color(0xFFD0E5EC)
+val KaghazOnPrimaryContainer = Color(0xFF0E2C37)
+val KaghazSecondary = Color(0xFF9E4431) // Warm Terracotta
+val KaghazOnSecondary = Color(0xFFFAF6EE)
+val KaghazSecondaryContainer = Color(0xFFF6DDD6)
+val KaghazOnSecondaryContainer = Color(0xFF47180F)
+val KaghazTertiary = Color(0xFF9B6A24) // Antique Gold
+val KaghazOnTertiary = Color(0xFFFAF6EE)
+val KaghazTertiaryContainer = Color(0xFFF6E7CD)
+val KaghazOnTertiaryContainer = Color(0xFF3E2707)
+val KaghazOnBackground = Color(0xFF1C1917)
+val KaghazOnSurface = Color(0xFF1C1917)
+val KaghazOnSurfaceVariant = Color(0xFF575049)
+val KaghazOutline = Color(0xFFD6CBB8)
+
+// --- Sepia (Purani Kitab - Warm Parchment) ---
+val SepiaBackground = Color(0xFFF2E5CE)
+val SepiaSurface = Color(0xFFEAD9BC)
+val SepiaSurfaceVariant = Color(0xFFDFCAA7)
+val SepiaPrimary = Color(0xFF7B3F22)
+val SepiaOnPrimary = Color(0xFFFFF8EE)
+val SepiaPrimaryContainer = Color(0xFFF5D8C7)
+val SepiaOnPrimaryContainer = Color(0xFF3B1A09)
+val SepiaSecondary = Color(0xFF28555A)
+val SepiaOnSecondary = Color(0xFFFFF8EE)
+val SepiaSecondaryContainer = Color(0xFFD2E5E7)
+val SepiaOnSecondaryContainer = Color(0xFF102A2D)
+val SepiaTertiary = Color(0xFF8C5D18)
+val SepiaOnTertiary = Color(0xFFFFF8EE)
+val SepiaTertiaryContainer = Color(0xFFF3DEC0)
+val SepiaOnTertiaryContainer = Color(0xFF382204)
+val SepiaOnBackground = Color(0xFF2A1E14)
+val SepiaOnSurface = Color(0xFF2A1E14)
+val SepiaOnSurfaceVariant = Color(0xFF5F4C3C)
+val SepiaOutline = Color(0xFFCBB492)
+
+// --- Shab (Night Reading - Deep Obsidian) ---
+val ShabBackground = Color(0xFF121518)
+val ShabSurface = Color(0xFF1B2025)
+val ShabSurfaceVariant = Color(0xFF242B32)
+val ShabPrimary = Color(0xFF7AB8CC)
+val ShabOnPrimary = Color(0xFF0A242E)
+val ShabPrimaryContainer = Color(0xFF1B3F4C)
+val ShabOnPrimaryContainer = Color(0xFFD0ECF5)
+val ShabSecondary = Color(0xFFDF8C73)
+val ShabOnSecondary = Color(0xFF3B160C)
+val ShabSecondaryContainer = Color(0xFF542519)
+val ShabOnSecondaryContainer = Color(0xFFFADAD0)
+val ShabTertiary = Color(0xFFE0B46B)
+val ShabOnTertiary = Color(0xFF342204)
+val ShabTertiaryContainer = Color(0xFF4C3510)
+val ShabOnTertiaryContainer = Color(0xFFF9E5C1)
+val ShabOnBackground = Color(0xFFEBE6DD)
+val ShabOnSurface = Color(0xFFEBE6DD)
+val ShabOnSurfaceVariant = Color(0xFFAEA69B)
+val ShabOutline = Color(0xFF384049)
